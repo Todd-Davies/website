@@ -1,5 +1,26 @@
 body {
   --dg-transclusion-padding: 0px;
+  --dg-content-padding-top: 0px;
+  --dg-filetree-padding: 29px 20px;
+  --dg-navbar-title-size-mobile: 26px;
+  --dg-logo-height-mobile: 40px;
+  --dg-external-link-padding: 0px;
+
+  .external-link {
+    text-decoration: none;
+    background-image: none;
+  }
+
+  .navbar-inner {
+    width: 100%;
+  }
+
+  .filetree-sidebar .site-logo {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    max-width: 100%;
+  }
 
   .note-header {
     margin-bottom: 10px;
@@ -56,4 +77,8 @@ body {
     right: -24px;
   }
 
+}
+
+.markdown-rendered p:first-of-type {
+  margin-block-start: 0;
 }
