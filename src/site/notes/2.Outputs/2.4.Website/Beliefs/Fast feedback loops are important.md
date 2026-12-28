@@ -16,7 +16,7 @@ Speed is especially important when the world is changing around you. If you're t
 Examples of this in practice:
 - Sending out an early draft of your writing (or testing the waters with a tweet/blog post before embarking on a big writing project)
 - Relatedly, having an "[MVP](https://en.wikipedia.org/wiki/Minimum_viable_product)" ready as soon as possible
-- The idea that [quantity leads to quality](https://austinkleon.com/2020/12/10/quantity-leads-to-quality-the-origin-of-a-parable/?utm_source=chatgpt.com), because you get lots of 
+- The idea that [quantity leads to quality](https://austinkleon.com/2020/12/10/quantity-leads-to-quality-the-origin-of-a-parable/?utm_source=chatgpt.com), because when you produce lots of output, you get lots of feedback and thus learn quickly.
 - Decision makers are more agile (and hence more effective) when they run a fast [OODA loop](https://en.wikipedia.org/wiki/OODA_loop) (observe, orient, decide, act).
 
 Counterexamples of this in practice:
