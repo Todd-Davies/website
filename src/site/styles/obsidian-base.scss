@@ -3068,7 +3068,6 @@ body {
   padding: 0;
   height: 100%;
   width: 100%;
-  overscroll-behavior: none;
 }
 body {
   text-rendering: optimizeLegibility;
@@ -12529,9 +12528,6 @@ em {
   margin-block-start: var(--p-spacing);
   margin-block-end: var(--p-spacing);
   unicode-bidi: plaintext;
-}
-.markdown-rendered p:first-of-type {
-  margin-block-start: 0;
 }
 .markdown-rendered mark {
   background-color: var(--text-highlight-bg);
