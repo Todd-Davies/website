@@ -1,4 +1,10 @@
 body {
+  // Green accent. The Typewriter theme is downloaded afresh on every build and,
+  // since June 2026, follows Obsidian's default (purple) accent instead.
+  --theme-accent-h: 129;
+  --theme-accent-s: 31.9%;
+  --theme-accent-l: 46.7%;
+
   --dg-transclusion-padding: 0px;
   --dg-content-padding-top: 0px;
   --dg-filetree-padding: 29px 20px;
